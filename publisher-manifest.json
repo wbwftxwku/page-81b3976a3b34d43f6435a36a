@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f95178f1544f9bf68b516c41",
+  "owner": "wbwftxwku",
+  "repo": "page-81b3976a3b34d43f6435a36a",
+  "title": "优云666",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "81b3976a3b34d43f6435a36a",
+      "a": "优云666",
+      "b": "2027官方最新地址导航",
+      "entity": "优云666",
+      "brand": "优云666",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0fc82a07751b04b6c27745d3445a5070505cc15eabde10681fe8cd31f38ba26d",
+      "content": {
+        "primary_entity": "优云666",
+        "keyword1": "优云666",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端：桌面端优先使用 Clash Verge，移动端可选 Shadowrocket 或 Clash for Android，路由器端建议 OpenWrt 配合 PassWall。",
+          "AI_CLIENTS_TITLE": "客户端按设备搭配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，下载对应客户端并导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，从基础版到团队版覆盖个人学习、流媒体与多设备办公场景，按年付可节省两个月费用。订阅导入后自动同步节点，客户端配置步骤清晰，新手也能快速完成。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度了解如何选择。",
+          "AI_FEATURES_TITLE": "套餐选择与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合轻度浏览，旗舰版300GB可满足流媒体与游戏加速，团队版1000GB支持多成员共享。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版5台，团队版20台；按实际同时在线数量选择即可，无需为闲置设备付费。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付折算后约为十个月价格；旗舰版与团队版年付还包含优先支持与定制路由权益。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先明确使用场景，再按设备选择客户端并导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "优云666提供多档位海外加速套餐，覆盖基础浏览、流媒体解锁与游戏专线加速。旗舰版配备IPLC专线与原生解锁，团队版支持企业定制路由。选择适合设备数量的档位即可开始使用。",
+          "AI_HERO_SUBTITLE": "多档套餐灵活适配",
+          "AI_HIGHLIGHT_1": "基础版每月15元起",
+          "AI_HIGHLIGHT_2": "旗舰版支持5台设备",
+          "AI_HIGHLIGHT_3": "年付约等于十个月价格",
+          "AI_PLANS_INTRO": "基础版每月100GB适合单人轻度使用；旗舰版300GB加IPLC专线，适合流媒体和游戏；团队版1000GB支持20台设备与定制路由。年付均按十个月计费。",
+          "AI_PLANS_TITLE": "套餐对比一览",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TEXT_2": "对照客户端列表确认设备系统是否在支持范围内，路由器用户需提前准备OpenWrt环境。",
+          "AI_STEP_TEXT_3": "下载对应客户端后导入订阅链接，节点信息会自动同步，无需逐条手动配置。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "优云666多档加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "优云666 支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "按设备系统选择对应客户端即可，基础版支持 3 台设备、旗舰版 5 台、团队版 20 台同时在线，可在多个系统客户端中选择使用。",
+          "AI_FAQ_QUESTION_2": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_2": "在对应客户端中按文档导入订阅链接，保存后刷新节点列表即可使用，各系统操作路径略有差异，可参考客户端说明。",
+          "AI_FAQ_QUESTION_3": "月付和年付怎么选更划算？",
+          "AI_FAQ_ANSWER_3": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，长期使用选年付更省。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "各档套餐月度流量分别为 100GB、300GB 与 1000GB，接近上限时可升级到更高档位或调整使用习惯。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版有什么区别？",
+          "AI_FAQ_ANSWER_5": "旗舰版面向个人，含 IPLC 专线游戏加速优化与优先工单支持；团队版支持更多设备、VIP 高带宽节点与企业定制路由。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "3cuan.cn",
+    "host": "3cuan.cn"
+  },
+  "file_hashes": {
+    "index.html": "9ec9e5a37185d26834c6fc3442d2e8abc14243ea1a280c488bb21453498a1e6a",
+    "sitemap.xml": "07b0843f42fad20dfd31f70985996127a038457b41a01a3302ae1ac3ec361b43",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9e5c528b10e1af0ea104610c6dcff5c638b887e892817972087337e0dac1d607",
+    "robots.txt": "33ea0abba5876108ee2fd87b55f24718ff6ead05303619c87e4cf3712be83f0e",
+    "858b945439289dd9ee1425c267a5729d.txt": "8df80e1ab18edaa8b89820b5a6b732cd48ee6dbbd5f42e7d235f0737b3e611ec"
+  },
+  "revision": "6e08747fecb1f8ed472fa3a6ea967d3999069a8749fe40dde945dba3011aa4c6"
+}
